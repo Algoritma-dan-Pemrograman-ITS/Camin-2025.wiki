@@ -2,6 +2,4 @@
 
 Github Classroom
 
-Deadline:
-
-**TBA**
+Deadline: **TBA**
