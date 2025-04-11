@@ -140,9 +140,9 @@ GitHub adalah layanan hosting repository Git berbasis web yang memudahkan kolabo
 - **Dokumentasi yang Jelas:** Sertakan README, CONTRIBUTING, dan dokumentasi lainnya untuk memudahkan anggota tim yang lain.
 - **Gunakan Issues untuk Pelacakan:** Catat dan diskusikan bug atau ide fitur baru dalam GitHub Issues.
 
-# Pendahuluan Laravel (ini untuk refresh Laravel mereka)
+# Pendahuluan Laravel
 
-## 1. Pendahuluan Laravel
+## 1. Apa itu Laravel ?
 
 Laravel adalah salah satu framework PHP yang sangat populer karena sintaksnya yang elegan, dokumentasinya yang lengkap, serta ekosistem yang mendukung pengembangan aplikasi web modern dengan cepat dan efisien. Versi 12 membawa peningkatan pada performa, fitur baru, dan peningkatan keamanan yang terus mengikuti standar industri.
 
