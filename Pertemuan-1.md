@@ -141,7 +141,6 @@ GitHub adalah layanan hosting repository Git berbasis web yang memudahkan kolabo
 - **Gunakan Issues untuk Pelacakan:** Catat dan diskusikan bug atau ide fitur baru dalam GitHub Issues.
 
 # Pendahuluan Laravel (ini untuk refresh Laravel mereka)
-### MVC
 
 ## 1. Pendahuluan Laravel
 
@@ -468,15 +467,3 @@ Blade memungkinkan Anda membuat *layout* dasar yang kemudian dapat diperluas ole
   ```blade
   <x-alert type="success" :message="$message" />
   ```
-
----
-
-## Kesimpulan
-- **Pendahuluan Laravel:** Pengenalan framework dan ecosystemnya.
-- **MVC:** Pemisahan logika aplikasi melalui model, view, dan controller.
-- **Routing:** Pengaturan alur URL serta pendekatan RESTful.
-- **CRUD:** Implementasi operasi dasar untuk pengelolaan data.
-- **Blade Templating:** Penggunaan engine templating untuk membuat tampilan dinamis dan reusable.
-### Routing
-### CRUD
-### Blade templating
