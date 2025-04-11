@@ -143,6 +143,7 @@ GitHub adalah layanan hosting repository Git berbasis web yang memudahkan kolabo
 # Pendahuluan Laravel
 
 ## 1. Apa itu Laravel ?
+<img src="https://github.com/user-attachments/assets/cf6e3805-b613-42b0-878c-a4e9e4a8d987" width="500"/>
 
 Laravel adalah salah satu framework PHP yang sangat populer karena sintaksnya yang elegan, dokumentasinya yang lengkap, serta ekosistem yang mendukung pengembangan aplikasi web modern dengan cepat dan efisien. Versi 12 membawa peningkatan pada performa, fitur baru, dan peningkatan keamanan yang terus mengikuti standar industri.
 
@@ -155,8 +156,9 @@ Laravel adalah salah satu framework PHP yang sangat populer karena sintaksnya ya
 ---
 
 ## 2. Konsep Model-View-Controller (MVC)
+<img src="https://github.com/user-attachments/assets/fa5f28de-a093-468b-81dd-f97de0849e22" width="500"/>
 
-Laravel menggunakan arsitektur MVC sebagai pola desain utama untuk memisahkan logika aplikasi, tampilan, dan pengelolaan data. Ini memudahkan perawatan kode serta kolaborasi antara developer front-end dan back-end.
+Laravel menggunakan arsitektur MVC sebagai pola desain utama untuk memisahkan logika aplikasi, tampilan, dan pengelolaan data. Ini memudahkan _maintenance code_ serta kolaborasi antara developer front-end dan back-end.
 
 ### a. Model
 - **Definisi:** Model bertanggung jawab untuk interaksi dengan basis data. Di Laravel, model biasanya menggunakan **Eloquent ORM**, yang menyediakan query builder dan relasi antar tabel.
@@ -217,6 +219,8 @@ Laravel menggunakan arsitektur MVC sebagai pola desain utama untuk memisahkan lo
   ```
 
 ---
+<img src="https://github.com/user-attachments/assets/7908868e-b32d-48c2-a232-f5e94bb72107" width="500"/>
+
 
 ## 3. Routing di Laravel
 
