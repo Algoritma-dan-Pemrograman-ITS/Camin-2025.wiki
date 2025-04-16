@@ -1,55 +1,65 @@
 ## Laravel Lanjutan
-### Laravel dengan Livewire
+Materi ini dirancang untuk memahami topik-topik lanjutan dalam pengembangan aplikasi web menggunakan Laravel 12. Outline ini mencakup integrasi dengan Livewire, React, dan Vue, penggunaan Eloquent, serta operasi CRUD tingkat lanjut menggunakan perintah artisan.
 
-**Kelebihan:**
-- **Pendekatan Tanpa JavaScript yang advanced:**  
-  Menggunakan Livewire memungkinkan Anda membangun fitur interaktif hanya dengan menggunakan Blade dan PHP, sehingga tidak perlu menguasai framework JavaScript.
-- **Integrasi Langsung dengan Laravel:**  
-  Livewire bekerja secara native dengan Laravel, sehingga alur kerja dan manajemen data mengikuti konvensi Laravel tanpa memerlukan API terpisah.
-- **Kemudahan Pengembangan:**  
-  Bagi developer yang lebih nyaman dengan PHP, Livewire menyederhanakan pembuatan komponen dinamis tanpa harus mempelajari JavaScript secara mendalam.
+### Laravel with Livewire
+Livewire memanfaatkan Blade untuk merender komponen secara langsung di server, menjadikannya alternatif sederhana dibandingkan framework JavaScript seperti Vue atau React.
 
-**Cocok untuk:**  
-Developer Laravel yang ingin membangun aplikasi dengan interaksi dinamis tanpa kompleksitas pengelolaan JavaScript yang advanced.
+Membuat komponent Livewire, contoh membuat Counter
+```
+php artisan make:livewire Counter
+```
+Hal tersebut akan menghasilkan 2 file:
+CLASS: app/Livewire/Counter.php
+VIEW:  resources/views/livewire/counter.blade.php
 
-[link dokumentasi livewire](https://livewire.laravel.com/docs/)
+Class Counter `Counter.php`
+```php
+class Counter extends Component
+{
+    public $count = 0;
+
+    public function increment()
+    {
+        $this->count++;
+    }
+    
+    public function render()
+    {
+        return view('livewire.counter');
+    }
+}
+```
+
+View `counter.blade.php`
+```php
+<div>
+    <button wire:click="increment">+</button>
+    <h1>{{ $count }}</h1>
+</div>
+```
+
+**Kelebihan Laravel dengan Livewire (_Server-driven UI_)**
+NO | KELEBIHAN | PENJELASAN
+-- | -- | --
+1️⃣ | Tanpa JavaScript Manual | Kamu bisa membuat UI dinamis langsung dengan Blade dan PHP, tanpa harus menulis JS. Sangat cocok untuk PHP developer.
+2️⃣ | Integrasi Penuh dengan Laravel | Mendukung fitur Laravel seperti validation, routing, authorization, file uploads, dan Eloquent ORM secara langsung.
+3️⃣ | Realtime Interaksi dengan Komponen | Perubahan data langsung muncul di UI berkat DOM diffing. Tak perlu AJAX manual.
+4️⃣ | Cocok untuk CRUD dan Form yang Dinamis | Sangat efisien untuk mengelola form, tabel dinamis, modal, notifikasi, dll.
+5️⃣ | Komponen Ringan dan Mudah Digunakan | Struktur class + view membuat kodenya bersih dan mudah dipelihara.
+6️⃣ | Livewire + Alpine.js = Powerful | Kombinasi ini memungkinkan pembuatan frontend interaktif tanpa framework frontend besar.
 
 
----
+### Laravel with React
+React adalah library JavaScript populer untuk membangun antarmuka pengguna yang interaktif. Laravel 12 menyediakan starter kit resmi untuk React, yang menggunakan Inertia.js untuk menghubungkan backend Laravel dengan frontend React tanpa perlu API terpisah.
+**Instalasi** 
+```
+npm install react react-dom
+npm install --save-dev @vitejs/plugin-react
+```
 
-### Laravel dengan React
 
-**Kelebihan:**
-- **Fleksibilitas dan Skalabilitas:**  
-  React sangat cocok untuk membangun antarmuka yang kompleks dan interaktif. Pemisahan yang jelas antara backend (Laravel) dan frontend (React) memungkinkan skalabilitas aplikasi yang lebih tinggi.
-- **Komunitas Besar dan Ekosistem Lengkap:**  
-  Dukungan komunitas dan banyaknya pustaka pendukung membuat integrasi React semakin mudah dilakukan, terutama untuk aplikasi dengan kebutuhan UI yang dinamis.
-- **Pendekatan SPA (Single Page Application):**  
-  Dengan React, Anda dapat membangun aplikasi berbasis SPA yang responsif, sehingga memberikan pengalaman pengguna yang lebih halus dan cepat.
 
-**Cocok untuk:**  
-Tim pengembang dengan keahlian frontend modern yang ingin membuat aplikasi dengan antarmuka pengguna yang kompleks, interaktif, dan responsif.
-
-[link dokumentasi react](https://react.dev/learn)
-
----
-
-### Laravel dengan Vue
-
-**Kelebihan:**
-- **Integrasi Native dengan Laravel:**  
-  Laravel menyediakan scaffolding bawaan untuk Vue, yang memudahkan proses awal integrasi dan mempercepat pengembangan aplikasi.
-- **Kurva Pembelajaran yang Ramah:**  
-  Vue dikenal memiliki dokumentasi yang jelas dan struktur yang sederhana, sehingga lebih mudah dipelajari bagi pengembang yang baru mengenal framework JavaScript.
-- **Keseimbangan Antara Kompleksitas dan Kemudahan Penggunaan:**  
-  Vue memungkinkan pembuatan antarmuka yang dinamis dengan konfigurasi minimal, sekaligus mendukung aplikasi berskala menengah yang membutuhkan interaksi real-time.
-
-**Cocok untuk:**  
-Developer yang menginginkan integrasi cepat dan mudah antara Laravel dengan framework JavaScript, serta tim yang mencari solusi menengah antara kompleksitas React dan kemudahan Livewire.
-
-[link dokumentasi vue](https://vuejs.org/guide/introduction.html)
-
----
+### Laravel with Vue
 ### Eloquent
 ### Advance in CRUD
 ```
@@ -63,7 +73,6 @@ php artisan make:model NAME -a
 6. Request
 7. Policy
 
-## Final Project kelompok + nyari kelompok
+## FINAL PROJECT
 
-Github Classroom (LINK)
-**Kriteria Final Project** 
+[Join Github Classroom](https://classroom.github.com/a/F2jMNYEq)
