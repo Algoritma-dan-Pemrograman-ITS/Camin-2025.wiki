@@ -12,6 +12,9 @@
 **Cocok untuk:**  
 Developer Laravel yang ingin membangun aplikasi dengan interaksi dinamis tanpa kompleksitas pengelolaan JavaScript yang advanced.
 
+[link dokumentasi livewire](https://livewire.laravel.com/docs/)
+
+
 ---
 
 ### Laravel dengan React
@@ -27,6 +30,8 @@ Developer Laravel yang ingin membangun aplikasi dengan interaksi dinamis tanpa k
 **Cocok untuk:**  
 Tim pengembang dengan keahlian frontend modern yang ingin membuat aplikasi dengan antarmuka pengguna yang kompleks, interaktif, dan responsif.
 
+[link dokumentasi react](https://react.dev/learn)
+
 ---
 
 ### Laravel dengan Vue
@@ -41,6 +46,8 @@ Tim pengembang dengan keahlian frontend modern yang ingin membuat aplikasi denga
 
 **Cocok untuk:**  
 Developer yang menginginkan integrasi cepat dan mudah antara Laravel dengan framework JavaScript, serta tim yang mencari solusi menengah antara kompleksitas React dan kemudahan Livewire.
+
+[link dokumentasi vue](https://vuejs.org/guide/introduction.html)
 
 ---
 ### Eloquent
