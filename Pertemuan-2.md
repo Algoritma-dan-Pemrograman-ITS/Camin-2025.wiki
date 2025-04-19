@@ -177,7 +177,7 @@ Butuh dukungan resmi Laravel & frontend nyaman | Vue
 
 ## Laravel Eloquent
 
-1. Migration
+### Migration
 
 Migration pada Laravel merupakan sebuah fitur yang dapat membantu kita mengelola database secara efisien dengan menggunakan kode. Migration membantu kita dalam membuat (create), mengubah (edit), dan menghapus (delete) struktur tabel dan kolom pada database milik kita dengan cepat dan mudah. Dengan menggunakan migration kita dapat membuat skema database secara langsung dengan mengeksekusi kode program, bukan melalui eksekusi query SQL. Dengan menggunakan migration, kita menggantikan query SQL dengan kode program PHP untuk membuat skema database kita.
 
@@ -230,6 +230,8 @@ public function up()
 ```
 
 > Untuk dapat mengetahui tipe data apa saja yang tersedia dapat dilihat di [sini](https://laravel.com/docs/12.x/migrations#available-column-types)
+
+### Database Modelling
 
 ## FINAL PROJECT
 
