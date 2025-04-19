@@ -1,7 +1,7 @@
-* Integrasi AI dengan Web Application
-## 1. Dapetin Gemini API Key
+# Buat simple chatbot
+## 1. Gemini API Key
 
-1. Buka situs **[[ai.dev](https://ai.dev/)](https://ai.dev)**
+1. Buka situs **[aistudio dari google](https://ai.dev)**
 2. Klik tombol **"Get API KEY"**
 3. Buat API key baru dengan klik **"Create API Key"**
 4. Copy API key-nya
