@@ -1,3 +1,5 @@
+**Deadline: 30 April 2025** 
+
   **Kriteria Utama:**
   * Menggunakan Laravel 12
   * Mengimplementasikan **minimal** 2 tabel, untuk  CRUD yang memiliki **relasi  antar-tabel**
@@ -18,7 +20,3 @@
 
 
   [Notes] Diharamkan meng-clone repository orang lain
-
-***
-
-**Deadline: 30 April 2025**
