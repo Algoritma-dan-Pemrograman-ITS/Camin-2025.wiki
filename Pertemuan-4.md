@@ -2,7 +2,7 @@
 
 
   ### **Criteria:**
-  * Mengimplementasikan **minimal** 2 tabel, untuk  CRUD yang memiliki **relasi  antar-tabel
+  * Mengimplementasikan **minimal** 2 tabel, untuk  CRUD yang memiliki **relasi  antar-tabel**
   * Nilai + jika mengimplementasikan AI
 
   **Hosting**
