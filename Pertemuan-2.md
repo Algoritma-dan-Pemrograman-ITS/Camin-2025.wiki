@@ -231,6 +231,101 @@ public function up()
 
 > Untuk dapat mengetahui tipe data apa saja yang tersedia dapat dilihat di [sini](https://laravel.com/docs/12.x/migrations#available-column-types)
 
+## Policy
+
+Policy adalah kelas yang menangani otorisasi berdasarkan model. Kelas ini memudahkan kita untuk melakukan autentikasi apakah sebuah user dapat melakukan action yang tersedia. Misal kita ingin mengecek apakah user dapat melakukan proses create pada suatu model.
+
+### Membuat Policy
+
+Gunakan perintah artisan (contoh untuk model Post):
+
+```bash
+php artisan make:policy PostPolicy --model=Post
+```
+
+File akan dibuat di `app/Policies/PostPolicy.php`.
+
+### Struktur Policy
+
+Contoh method `update`:
+
+```php
+public function update(User $user, Post $post): bool
+{
+    return $user->id === $post->user_id;
+}
+```
+
+### Mendaftarkan Policy
+
+Tambahkan ke `AuthServiceProvider`:
+
+```php
+protected $policies = [
+    Post::class => PostPolicy::class,
+];
+```
+
+### Menggunakan Policy
+
+#### Di Controller
+
+```php
+if (Auth::user()->can('update', $post)) {
+    // logic
+}
+```
+
+#### Di Blade
+
+```blade
+@can('update', $post)
+    <button>Edit</button>
+@endcan
+```
+
+#### Di Route
+
+```php
+Route::put('/post/{post}', function (Post $post) {
+    // ...
+})->middleware('can:update,post');
+```
+
+### Di Livewire
+
+#### Menggunakan method `authorize` di komponen Livewire
+
+```php
+use Livewire\Component;
+use App\Models\Post;
+
+class EditPost extends Component
+{
+    public Post $post;
+
+    public function mount(Post $post)
+    {
+        $this->post = $post;
+        $this->authorize('update', $post);
+    }
+
+    public function save()
+    {
+        $this->authorize('update', $this->post);
+
+        // Simpan data
+        $this->post->save();
+    }
+
+    public function render()
+    {
+        return view('livewire.edit-post');
+    }
+}
+```
+
+
 ## FINAL PROJECT
 
 [Join Github Classroom](https://classroom.github.com/a/F2jMNYEq)
