@@ -3,7 +3,7 @@
 
   ### **Criteria:**
   * Mengimplementasikan **minimal** 2 tabel, untuk  CRUD yang memiliki **relasi  antar-tabel**
-  * Nilai + jika mengimplementasikan AI
+  * Nilai plus jika mengimplementasikan AI
 
   **Hosting**
   * Tidak wajib di‑hosting, demo cukup di localhost
