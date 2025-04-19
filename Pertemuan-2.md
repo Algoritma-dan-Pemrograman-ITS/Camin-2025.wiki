@@ -58,21 +58,6 @@ npm install --save-dev @vitejs/plugin-react
 ```
 
 
-
-### Laravel with Vue
-### Eloquent
-### Advance in CRUD
-```
-php artisan make:model NAME -a
-```
-1. Migration
-2. Model
-3. Controller
-4. Factory
-5. Seeder
-6. Request
-7. Policy
-
 ## FINAL PROJECT
 
 [Join Github Classroom](https://classroom.github.com/a/F2jMNYEq)
