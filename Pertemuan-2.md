@@ -231,8 +231,6 @@ public function up()
 
 > Untuk dapat mengetahui tipe data apa saja yang tersedia dapat dilihat di [sini](https://laravel.com/docs/12.x/migrations#available-column-types)
 
-### Database Modelling
-
 ## FINAL PROJECT
 
 [Join Github Classroom](https://classroom.github.com/a/F2jMNYEq)
