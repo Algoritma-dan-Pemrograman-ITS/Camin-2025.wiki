@@ -2,7 +2,7 @@
   * Menggunakan Laravel 12
   * Mengimplementasikan **minimal** 2 tabel, untuk  CRUD yang memiliki **relasi  antar-tabel**
   * Nilai plus jika mengimplementasikan AI API
-  * **Tim: ** Boleh dikerjakan sendiri atau berkelompok maksimal 2 orang
+  * **Tim:** Boleh dikerjakan sendiri atau berkelompok maksimal 2 orang
 
   **Hosting**
   * Tidak wajib di‑hosting, demo cukup di localhost
