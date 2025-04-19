@@ -1,6 +1,5 @@
 # Final Project
 
-[Join Github Classroom](https://classroom.github.com/a/F2jMNYEq)
 
 ## **Criteria:**
 * Mengimplementasikan **minimal** 2 tabel, untuk  CRUD yang memiliki **relasi  antar-tabel
