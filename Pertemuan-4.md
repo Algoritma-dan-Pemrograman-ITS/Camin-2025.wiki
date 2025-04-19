@@ -1,7 +1,7 @@
 # Final Project
 
 
-  ### **Criteria:**
+  **Criteria Utama:**
   * Menggunakan Laravel 12
   * Mengimplementasikan **minimal** 2 tabel, untuk  CRUD yang memiliki **relasi  antar-tabel**
   * Nilai plus jika mengimplementasikan AI API
