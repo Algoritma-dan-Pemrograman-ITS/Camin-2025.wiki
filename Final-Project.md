@@ -19,4 +19,6 @@
 
   [Notes] Diharamkan meng-clone repository orang lain
 
-### Deadline: 30 April 2025
+***
+
+**Deadline: 30 April 2025**
