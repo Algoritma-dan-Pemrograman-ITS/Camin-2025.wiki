@@ -20,6 +20,6 @@
 
 
 
-  [Notes]:
-  * Diharamkan meng-clone repository orang lain
+  [Notes] Diharamkan meng-clone repository orang lain
+
 ### Deadline: ??
