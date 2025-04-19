@@ -37,69 +37,68 @@ Ganti kontennya jadi kayak gini:
 
 namespace App\Livewire;
 
-use Livewire\Component;
 use Illuminate\Support\Facades\Http;
+use Livewire\Component;
 
 class Chat extends Component
 {
     public $message = '';
     public $messages = [];
-
     public function sendMessage()
     {
-        if (empty(\$this->message)) {
+        if (empty($this->message)) {
             return;
         }
 
         // Tambahin pesan user
-        \$this->messages[] = [
-            'content' => \$this->message,
+        $this->messages[] = [
+            'content' => $this->message,
             'isUser' => true
         ];
 
         try {
-            \$apiKey = env('GEMINI_API_KEY');
-            \$response = Http::post(
-                "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key={\$apiKey}",
+            $apiKey = env('GEMINI_API_KEY');
+            $response = Http::post(
+                "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key={$apiKey}",
                 [
                     'contents' => [
                         [
                             'parts' => [
-                                ['text' => \$this->message]
+                                ['text' => $this->message]
                             ]
                         ]
                     ]
                 ]
             );
 
-            if (\$response->successful()) {
-                \$botResponse = \$response->json()['candidates'][0]['content']['parts'][0]['text'] ?? 'No response';
-                \$this->messages[] = [
-                    'content' => \$botResponse,
+            if ($response->successful()) {
+                $botResponse = $response->json()['candidates'][0]['content']['parts'][0]['text'] ?? 'No response';
+                $this->messages[] = [
+                    'content' => $botResponse,
                     'isUser' => false
                 ];
             } else {
-                \$this->messages[] = [
+                $this->messages[] = [
                     'content' => 'Sorry, I encountered an error. Please try again.',
                     'isUser' => false
                 ];
             }
-        } catch (\Exception \$e) {
-            \$this->messages[] = [
+        } catch (\Exception $e) {
+            $this->messages[] = [
                 'content' => 'Sorry, I encountered an error. Please try again.',
                 'isUser' => false
             ];
         }
 
         // Reset input
-        \$this->message = '';
+        $this->message = '';
     }
-
     public function render()
     {
         return view('livewire.chat');
     }
 }
+
 ```
 
 ---
@@ -130,9 +129,9 @@ Isi file `chat.blade.php` dengan kode berikut:
             </div>
 
             <!-- Chat Messages -->
-            @foreach(\$messages as \$msg)
-                <div class="flex items-start {{ \$msg['isUser'] ? 'justify-end' : '' }} space-x-3">
-                    @if(!\$msg['isUser'])
+            @foreach($messages as $msg)
+                <div class="flex items-start {{ $msg['isUser'] ? 'justify-end' : '' }} space-x-3">
+                    @if(!$msg['isUser'])
                         <div class="flex-shrink-0">
                             <div class="h-8 w-8 rounded-full bg-blue-500 flex items-center justify-center">
                                 <svg class="h-5 w-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -142,8 +141,8 @@ Isi file `chat.blade.php` dengan kode berikut:
                             </div>
                         </div>
                     @endif
-                    <div class="rounded-lg {{ \$msg['isUser'] ? 'bg-blue-500' : 'bg-gray-100 dark:bg-neutral-800' }} p-3 max-w-[80%]">
-                        <p class="text-sm {{ \$msg['isUser'] ? 'text-white' : '' }}">{{ \$msg['content'] }}</p>
+                    <div class="rounded-lg {{ $msg['isUser'] ? 'bg-blue-500' : 'bg-gray-100 dark:bg-neutral-800' }} p-3 max-w-[80%]">
+                        <p class="text-sm {{ $msg['isUser'] ? 'text-white' : '' }}">{{ $msg['content'] }}</p>
                     </div>
                 </div>
             @endforeach
