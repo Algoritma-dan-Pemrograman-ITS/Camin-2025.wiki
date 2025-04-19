@@ -57,6 +57,61 @@ npm install react react-dom
 npm install --save-dev @vitejs/plugin-react
 ```
 
+## Laravel Eloquent
+
+1. Migration
+
+Migration pada Laravel merupakan sebuah fitur yang dapat membantu kita mengelola database secara efisien dengan menggunakan kode. Migration membantu kita dalam membuat (create), mengubah (edit), dan menghapus (delete) struktur tabel dan kolom pada database milik kita dengan cepat dan mudah. Dengan menggunakan migration kita dapat membuat skema database secara langsung dengan mengeksekusi kode program, bukan melalui eksekusi query SQL. Dengan menggunakan migration, kita menggantikan query SQL dengan kode program PHP untuk membuat skema database kita.
+
+### Struktur File Migration
+
+Anda dapat langsung melihat salah satu file migration yang sudah dibuatkan oleh laravel ketika pertama kali kita menginstall pada path `database/migrations`. Misal kita buka pada file `0001_01_01_000000_create_users_table.php`
+
+![contoh user migration](https://github.com/prnndk/hgts/blob/main/Modul2/source/user_migration.png)
+
+Pada file tersebut dapat dilihat ada dua function yaitu `up()` dan `down()`. Fungsi `up()` berisi perubahan struktur yang diinginkan, pada contoh fungsi tersebut dapat berisi beberapa `Schema::create()` yang berarti pada satu fungsi dapat membuat sekaligus beberapa tabel. Sementara fungsi `down()` berisi pembatalan aksi terhadap perubahan struktur yang dilakukan oleh `up()`.
+
+### Perintah Migration
+
+Berikut merupakan perintah yang dapat dijalankan di terminal berkaitan dengan migration:
+
+```bash
+### Menjalankan migrasi
+php artisan migrate
+### Mengembalikan perubahan database ke versi sebelum diubah
+php artisan migrate:rollback
+
+#Mengembalikan semua migrasi dan kemudian menjalankan perintah migrasi.
+php artisan migrate:refresh
+
+### Mereset Database dan melakukan migrasi ulang
+php artisan migrate:fresh
+```
+
+### Membuat Migration
+
+Pada modul 1 kita telah belajar untuk menampilkan data secara statis melalui array data yang kita buat, sekarang kita akan membuat sebuah table pada database yang akan menampung data dari aplikasi yang kita buat.
+
+Untuk itu pertama kita dapat membuat sebuah migration file yang akan membuat sebuah table. Perintah untuk membuat migration adalah
+
+```bash
+php artisan make:migration create_[nama]_table
+```
+
+setelah berhasil membuat buka folder `database/migrations` untuk membuka file yang barusan dibuat. Misal kita akan membuat tabel `mahasiswa`, maka pada fungsi `up()` dapat dituliskan.
+
+```php
+public function up()
+{
+    Schema::create('mahasiswa', function (Blueprint $table) {
+        $table->id(); // bisa diganti misal mau jadi uuid $table->uuid('id')->primary();
+        $table->string('email')->unique();
+        $table->timestamps();
+    });
+}
+```
+
+> Untuk dapat mengetahui tipe data apa saja yang tersedia dapat dilihat di [sini](https://laravel.com/docs/12.x/migrations#available-column-types)
 
 ## FINAL PROJECT
 
