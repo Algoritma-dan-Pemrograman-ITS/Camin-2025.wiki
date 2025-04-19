@@ -1,6 +1,3 @@
-# Final Project
-
-
   **Kriteria Utama:**
   * Menggunakan Laravel 12
   * Mengimplementasikan **minimal** 2 tabel, untuk  CRUD yang memiliki **relasi  antar-tabel**
